@@ -2,6 +2,16 @@
 
 两个零依赖、纯离线、免安装、无广告的 Windows 桌面英语学习小工具（`.NET Framework 4.x` + `WPF` 原生编译，无需额外安装运行库），通过同级本地数据文件自动联动。
 
+## 📸 界面预览
+
+### 桌面摸鱼单词条（`MoyuWordBar`）
+![桌面摸鱼单词条悬停释义预览](screenshots/wordbar-hover.png)
+
+### 零基础语法与拼写实验室（`MoyuGrammarLab`）
+![学习总览与 4 阶段 12 课路线图](screenshots/grammarlab-home.jpg)
+
+![L01 英语语序核心公式与中英对比](screenshots/grammarlab-lesson.jpg)
+
 ## ✨ 包含工具
 
 ### 1. 桌面摸鱼单词条（`MoyuWordBar`）
