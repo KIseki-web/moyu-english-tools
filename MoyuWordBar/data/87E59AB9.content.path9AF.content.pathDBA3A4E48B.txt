@@ -1,0 +1,13 @@
+# 自定义词库示例（支持 .txt / .csv / .tsv，UTF-8 编码）
+# 每行一个词条，用制表符(Tab)或英文逗号(,)分隔：
+# 格式 1（最简）：单词,中文释义
+# 格式 2（带音标）：单词,音标,中文释义
+# 格式 3（带例句）：单词,音标,中文释义,英文例句,例句中文
+# 格式 4（完整 8 列 TSV，同内置 words.tsv）：级别	单词	音标	音节	词性	释义	例句	例句中文
+# 以 # 开头的行会被自动忽略
+
+deadline,/ˈdedlaɪn/,截止日期,The deadline is Friday.,截止日期是周五。
+feedback,/ˈfiːdbæk/,反馈意见,Thanks for your quick feedback.,谢谢你的快速反馈。
+sample,/ˈsæmpəl/,样品；样本,Can you send a sample?,你能寄个样品吗？
+shipping,/ˈʃɪpɪŋ/,运费；发货,Shipping takes three days.,配送需要三天。
+quote,/kwoʊt/,报价,Please send a quote today.,请今天发一份报价。
