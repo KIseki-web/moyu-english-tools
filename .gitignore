@@ -1,0 +1,12 @@
+# Personal learning records & settings
+progress.json
+settings.json
+studio_data.json
+custom_words.tsv
+*.log
+
+# Compiled binaries & release packages
+*.exe
+*.pdb
+*.zip
+Release/
