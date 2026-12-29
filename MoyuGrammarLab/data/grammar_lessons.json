@@ -1,0 +1,922 @@
+[
+  {
+    "id": "L01",
+    "stage": "阶段一 · 造出第一句话",
+    "title": "英语语序：谁 + 做什么 + 什么",
+    "subtitle": "搞定最核心的句子骨架，别再按中文硬翻译",
+    "formula": "主语(谁) + 动词(做什么) + 宾语(什么) + 地点 + 时间",
+    "mnemonic": "口诀：谁做什么放前面，地点在前时间后！",
+    "rules": [
+      "英语最基本的句子顺序和中文很像：谁 + 做什么 + 对什么做，例如 I drink water.",
+      "最容易写反的是【时间和地点】：中文常说「我今天在家工作」，英语习惯把「在家 / 今天」放到句尾。",
+      "同时出现地点和时间时，通常【小地点在前，时间在最后】：at home today。",
+      "一个完整句子必须有【动词】，不能只靠形容词直接挂在人后面（下节课用 am/is/are 解决）。"
+    ],
+    "tableTitle": "中英文语序对比",
+    "tableHeaders": ["中文习惯", "英语正确顺序", "拆解"],
+    "tableRows": [
+      ["我每天喝水", "I drink water every day.", "I + drink + water + [时间]"],
+      ["我在家工作", "I work at home.", "I + work + [地点]"],
+      ["她今晚在房间看书", "She reads books in her room tonight.", "谁+动作+物 + [地点] + [时间]"],
+      ["我非常喜欢茶", "I really like tea.", "程度词 really 放在动词前"]
+    ],
+    "pitfalls": [
+      { "wrong": "I very like coffee.", "right": "I really like coffee.", "note": "very 不能直接修饰动词，表达“很喜欢”要用 really like 或 like ... very much。" },
+      { "wrong": "I tomorrow go to school.", "right": "I go to school tomorrow.", "note": "时间词 tomorrow 习惯放到句子末尾。" }
+    ],
+    "examples": [
+      { "en": "I drink warm water every morning.", "zh": "我每天早上喝温水。", "focus": "every morning 放句尾" },
+      { "en": "She works in a small office.", "zh": "她在一个小办公室里工作。", "focus": "in a small office 放句尾" },
+      { "en": "We eat dinner at home tonight.", "zh": "我们今晚在家吃晚饭。", "focus": "地点 at home 在时间 tonight 前" },
+      { "en": "He learns five new words every day.", "zh": "他每天学五个新单词。", "focus": "主+动+宾+时间" },
+      { "en": "I really like this quiet place.", "zh": "我真的很喜欢这个安静的地方。", "focus": "really 放在动词 like 前" }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt": "想表达“我每天在家看书”，哪一句语序最自然？",
+        "options": ["I every day at home read books.", "I read books at home every day.", "I read books every day at home.", "At home I every day read books."],
+        "answer": "I read books at home every day.",
+        "explain": "基本顺序是：谁(I) + 动作(read) + 对象(books) + 地点(at home) + 时间(every day)。"
+      },
+      {
+        "type": "choice",
+        "prompt": "想表达“我非常喜欢这个颜色”，哪一句正确？",
+        "options": ["I very like this color.", "I really like this color.", "I like very this color.", "Very I like this color."],
+        "answer": "I really like this color.",
+        "explain": "英语里 very 不能直接放在动词前面，要用 really like，或说 I like this color very much。"
+      },
+      {
+        "type": "choice",
+        "prompt": "下面哪一句中，时间词 tomorrow 放得最地道？",
+        "options": ["I tomorrow will call you.", "I will tomorrow call you.", "I will call you tomorrow.", "Call tomorrow I will you."],
+        "answer": "I will call you tomorrow.",
+        "explain": "日常陈述句里，tomorrow / yesterday / today 通常放在句尾。"
+      },
+      {
+        "type": "order",
+        "prompt": "请按正确语序拼出：“我早上喝咖啡。”",
+        "tokens": ["every morning", "drink", "I", "coffee"],
+        "answer": "I drink coffee every morning.",
+        "explain": "主语 I + 动作 drink + 对象 coffee + 时间 every morning。"
+      },
+      {
+        "type": "order",
+        "prompt": "请按正确语序拼出：“我们今晚在公园散步。”",
+        "tokens": ["in the park", "walk", "tonight", "We"],
+        "answer": "We walk in the park tonight.",
+        "explain": "地点 in the park 放在时间 tonight 前面。"
+      },
+      {
+        "type": "order",
+        "prompt": "请按正确语序拼出：“我真的很喜欢苹果。”",
+        "tokens": ["apples", "really", "I", "like"],
+        "answer": "I really like apples.",
+        "explain": "really 放在实义动词 like 前面加强语气。"
+      }
+    ]
+  },
+  {
+    "id": "L02",
+    "stage": "阶段一 · 造出第一句话",
+    "title": "be 动词三兄弟：am / is / are",
+    "subtitle": "表示“是什么、怎么样、在哪里”的全能粘合剂",
+    "formula": "I am · he/she/it is · you/we/they are",
+    "mnemonic": "口诀：我用 am 你用 are，is 连着他她它，复数全都用 are！",
+    "rules": [
+      "中文说「我累了」没有“是”，但英语形容词前必须加 be 动词：I am tired.",
+      "肯定句：I am / He is / You are；口语常缩写为 I'm / He's / You're。",
+      "否定句：直接在 am/is/are 后面加 not（I'm not / isn't / aren't）。",
+      "变疑问句：把 am/is/are 挪到句首即可！例如 Are you ready?"
+    ],
+    "tableTitle": "be 动词搭配速查表",
+    "tableHeaders": ["主语", "肯定", "否定", "一般疑问"],
+    "tableRows": [
+      ["I（我）", "I am (I'm)", "I am not", "Am I ...?"],
+      ["he / she / it / 单数", "is ('s)", "is not (isn't)", "Is he/it ...?"],
+      ["you / we / they / 复数", "are ('re)", "are not (aren't)", "Are you/they ...?"]
+    ],
+    "pitfalls": [
+      { "wrong": "I tired today.", "right": "I am tired today.", "note": "不能漏掉 be 动词 am！英语里形容词不能直接跟在主语后面。" },
+      { "wrong": "I am like music.", "right": "I like music.", "note": "句子里已经有普通动作动词 like 时，不要再多加一个 am/is/are！" }
+    ],
+    "examples": [
+      { "en": "I am ready now.", "zh": "我现在准备好了。", "focus": "I + am + 形容词" },
+      { "en": "She is very kind and patient.", "zh": "她很善良也很有耐心。", "focus": "she + is" },
+      { "en": "The water is not hot.", "zh": "水不烫。", "focus": "is + not" },
+      { "en": "Are you busy right now?", "zh": "你现在忙吗？", "focus": "Are 提前变疑问句" },
+      { "en": "They are at the station.", "zh": "他们在车站。", "focus": "they + are + 地点" }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt": "My keys ____ on the table.",
+        "options": ["am", "is", "are", "be"],
+        "answer": "are",
+        "explain": "keys 是复数（不止一把钥匙），所以搭配 are。"
+      },
+      {
+        "type": "choice",
+        "prompt": "下面哪一句表示“她现在不忙”？",
+        "options": ["She not busy now.", "She isn't busy now.", "She doesn't busy now.", "She aren't busy now."],
+        "answer": "She isn't busy now.",
+        "explain": "主语是 she，形容词 busy 前用 is，否定直接加 not 缩写成 isn't。"
+      },
+      {
+        "type": "choice",
+        "prompt": "哪一句是正确的？",
+        "options": ["I am like warm tea.", "I am want water.", "I am happy today.", "He are my friend."],
+        "answer": "I am happy today.",
+        "explain": "happy 是形容词，需要搭配 am；而 like / want 是普通动词，前面不能加 am。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出疑问句：“你准备好了吗？”",
+        "tokens": ["ready", "you", "Are"],
+        "answer": "Are you ready?",
+        "explain": "把 be 动词 Are 提到主语 you 前面即可构成疑问句。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出否定句：“今天天气不冷。”",
+        "tokens": ["today", "cold", "It", "is not"],
+        "answer": "It is not cold today.",
+        "explain": "主语 It + is not + 形容词 cold + 时间 today。"
+      },
+      {
+        "type": "choice",
+        "prompt": "This room ____ quiet and bright.",
+        "options": ["am", "is", "are", "do"],
+        "answer": "is",
+        "explain": "this room 是单数名词，用 is。"
+      }
+    ]
+  },
+  {
+    "id": "L03",
+    "stage": "阶段一 · 造出第一句话",
+    "title": "疑问与否定助手：do / does",
+    "subtitle": "遇到普通动作词，如何说“不”和提问？",
+    "formula": "don't / doesn't + 动词原形 · Do / Does + 主语 + 动词原形?",
+    "mnemonic": "口诀：普通动词变否定问句，请出 do/does，后面动词变回原形！",
+    "rules": [
+      "句子里没有 be 动词、而是普通动作（like / work / eat / need）时，不能直接加 not。",
+      "否定句借用助手：I/you/we/they 用 don't；he/she/it/单数 用 doesn't。",
+      "疑问句把 Do 或 Does 放句首，例如 Do you need help? / Does he live here?",
+      "超关键细节：一旦前面用了 does 或 doesn't，后面的动词必须【打回原形】（去掉 -s）。"
+    ],
+    "tableTitle": "do / does 用法对照",
+    "tableHeaders": ["主语", "否定", "一般疑问", "简短回答"],
+    "tableRows": [
+      ["I / you / we / they", "don't + 动词原形", "Do you like tea?", "Yes, I do. / No, I don't."],
+      ["he / she / it / 单数", "doesn't + 动词原形", "Does she work here?", "Yes, she does. / No, she doesn't."]
+    ],
+    "pitfalls": [
+      { "wrong": "I no like spicy food.", "right": "I don't like spicy food.", "note": "不能直接用 no 否定动词，必须用 don't。" },
+      { "wrong": "Does he likes coffee?", "right": "Does he like coffee?", "note": "前面已经有 Does 当助手，likes 要打回原形 like！" }
+    ],
+    "examples": [
+      { "en": "I don't eat breakfast late.", "zh": "我不会太晚吃早饭。", "focus": "don't + 动词原形" },
+      { "en": "She doesn't drink coffee at night.", "zh": "她晚上不喝咖啡。", "focus": "doesn't + drink（原形）" },
+      { "en": "Do you need any help?", "zh": "你需要帮忙吗？", "focus": "Do + you + need" },
+      { "en": "Does this shop open at ten?", "zh": "这家店十点开门吗？", "focus": "Does + 单数 + open" },
+      { "en": "What do you want for lunch?", "zh": "你午饭想吃什么？", "focus": "疑问词 What + do" }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt": "____ you have a pen?",
+        "options": ["Are", "Is", "Do", "Does"],
+        "answer": "Do",
+        "explain": "have 是普通动词，主语是 you，所以请助手 Do 放句首。"
+      },
+      {
+        "type": "choice",
+        "prompt": "He ____ live near the station.",
+        "options": ["don't", "doesn't", "isn't", "not"],
+        "answer": "doesn't",
+        "explain": "主语 he 是第三人称单数，live 是普通动词，用 doesn't。"
+      },
+      {
+        "type": "choice",
+        "prompt": "选出语法完全正确的一句：",
+        "options": ["Does she works here?", "Does she work here?", "Is she work here?", "She doesn't works here."],
+        "answer": "Does she work here?",
+        "explain": "用了 Does 之后，后面的实义动词 work 必须保持原形。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出：“我不明白这个问题。”",
+        "tokens": ["this question", "understand", "don't", "I"],
+        "answer": "I don't understand this question.",
+        "explain": "I + don't + 动词原形 understand + this question。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出：“你喜欢这个颜色吗？”",
+        "tokens": ["like", "Do", "this color", "you"],
+        "answer": "Do you like this color?",
+        "explain": "Do + you + like + this color?"
+      },
+      {
+        "type": "choice",
+        "prompt": "What time ____ the meeting start?",
+        "options": ["do", "does", "is", "are"],
+        "answer": "does",
+        "explain": "the meeting 是单数名词，搭配 does，start 保持原形。"
+      }
+    ]
+  },
+  {
+    "id": "L04",
+    "stage": "阶段二 · 轻松表达时间",
+    "title": "一般现在时：习惯与日常",
+    "subtitle": "说每天反复做的事、喜好和客观事实",
+    "formula": "I/you/we/they + 动词原形 · he/she/it + 动词-s/-es",
+    "mnemonic": "口诀：单数第三人称（他她它），肯定句动词尾巴加 s！",
+    "rules": [
+      "表达习惯、日常规律、喜欢/讨厌或不变的事实，都用一般现在时。",
+      "主语是 I / you / we / they 或复数时，动词直接用原形。",
+      "主语是 he / she / it / 单数人名或事物（第三人称单数）时，动词要加 -s 或 -es。",
+      "常见信号词：every day（每天）, always（总是）, often（经常）, usually（通常）, sometimes（有时）。"
+    ],
+    "tableTitle": "三单动词变化常见规则",
+    "tableHeaders": ["规则", "示例", "记忆提示"],
+    "tableRows": [
+      ["一般情况直接 + s", "work → works, drink → drinks", "最常见，占绝大多数"],
+      ["s/x/ch/sh/o 结尾 + es", "watch → watches, go → goes", "读起来更顺口"],
+      ["辅音+y 结尾改 ies", "study → studies, try → tries", "play 是元音+y，只加 s"],
+      ["特殊高频词", "have → has, be → is", "背熟这两个就行"]
+    ],
+    "pitfalls": [
+      { "wrong": "She work in an office.", "right": "She works in an office.", "note": "主语 She 是三单，肯定句动词别忘了加 s。" },
+      { "wrong": "He have a new phone.", "right": "He has a new phone.", "note": "have 的第三人称单数是 has，不是 haves！" }
+    ],
+    "examples": [
+      { "en": "I wake up at seven every day.", "zh": "我每天七点醒来。", "focus": "习惯 + every day" },
+      { "en": "She always arrives on time.", "zh": "她总是准时到达。", "focus": "she + arrives（加 s）" },
+      { "en": "My boss has a busy schedule.", "zh": "我老板日程很满。", "focus": "单数 + has" },
+      { "en": "He watches a movie every weekend.", "zh": "他每个周末看电影。", "focus": "watch → watches" },
+      { "en": "Good habits save energy.", "zh": "好习惯节省精力。", "focus": "客观事实，habits 为复数用 save" }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt": "Tom ____ coffee every morning.",
+        "options": ["drink", "drinks", "drinking", "is drink"],
+        "answer": "drinks",
+        "explain": "Tom 是单数第三人称，every morning 表习惯，动词加 s。"
+      },
+      {
+        "type": "choice",
+        "prompt": "The shop ____ at nine every day.",
+        "options": ["open", "opens", "opening", "is open"],
+        "answer": "opens",
+        "explain": "the shop 是单数，每日规律动作 open 变为 opens。"
+      },
+      {
+        "type": "choice",
+        "prompt": "She ____ two brothers and a cute dog.",
+        "options": ["have", "haves", "has", "is have"],
+        "answer": "has",
+        "explain": "have 的第三人称单数特殊变化是 has。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出：“他经常走路回家。”",
+        "tokens": ["home", "often", "He", "walks"],
+        "answer": "He often walks home.",
+        "explain": "频率词 often 放在动词 walks 前面，he 配 walks。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出：“我妈妈做饭很好吃。”",
+        "tokens": ["well", "My mom", "cooks", "really"],
+        "answer": "My mom cooks really well.",
+        "explain": "My mom 是三单，用 cooks；really well 修饰动词放句尾。"
+      },
+      {
+        "type": "choice",
+        "prompt": "选出三单变化正确的一项：",
+        "options": ["gos", "studys", "watches", "haves"],
+        "answer": "watches",
+        "explain": "ch 结尾加 es → watches（其余正确形式应为 goes / studies / has）。"
+      }
+    ]
+  },
+  {
+    "id": "L05",
+    "stage": "阶段二 · 轻松表达时间",
+    "title": "现在进行时：正在做的事",
+    "subtitle": "表达“此刻、眼下正在发生”的动作",
+    "formula": "主语 + am / is / are + 动词-ing",
+    "mnemonic": "口诀：be 动词和 ing，缺一不可真不行！",
+    "rules": [
+      "说“我正在吃饭 / 他在等你 / 外面在下雨”时，用 be 动词 + 动词-ing。",
+      "常见时间提示词：now（现在）, right now（此刻）, look!（看！）, listen!（听！）。",
+      "变否定：在 am/is/are 后加 not，例如 I am not sleeping.",
+      "变疑问：把 am/is/are 提到句首，例如 Are you waiting for me?"
+    ],
+    "tableTitle": "动词加 -ing 规则速查",
+    "tableHeaders": ["规则", "示例", "说明"],
+    "tableRows": [
+      ["一般直接 + ing", "read → reading, wait → waiting", "直接贴尾巴"],
+      ["不发音 e 结尾去 e + ing", "make → making, write → writing", "去掉末尾哑音 e"],
+      ["重读闭音节双写末尾 + ing", "run → running, sit → sitting", "短元音+单辅音常见词"]
+    ],
+    "pitfalls": [
+      { "wrong": "I waiting for the bus.", "right": "I am waiting for the bus.", "note": "不能漏掉 am/is/are！单写 waiting 不能做谓语。" },
+      { "wrong": "I am look for my phone.", "right": "I am looking for my phone.", "note": "用了 am 表示正在做，后面动词一定要加 -ing。" }
+    ],
+    "examples": [
+      { "en": "I am learning English right now.", "zh": "我现在正在学英语。", "focus": "am + learning" },
+      { "en": "He is making some coffee.", "zh": "他正在泡咖啡。", "focus": "is + making（去 e）" },
+      { "en": "Look! It is raining outside.", "zh": "看！外面正在下雨。", "focus": "is + raining" },
+      { "en": "We are waiting for the train.", "zh": "我们正在等火车。", "focus": "are + waiting" },
+      { "en": "Are you still working?", "zh": "你还在工作吗？", "focus": "Are 提前 + working" }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt": "Listen! Someone ____ a nice song.",
+        "options": ["sings", "is singing", "singing", "are singing"],
+        "answer": "is singing",
+        "explain": "Listen! 提示动作此刻正在发生，Someone 按单数用 is singing。"
+      },
+      {
+        "type": "choice",
+        "prompt": "I am ____ an email to my boss right now.",
+        "options": ["write", "writes", "writing", "writeing"],
+        "answer": "writing",
+        "explain": "write 以不发音的 e 结尾，去 e 再加 ing → writing。"
+      },
+      {
+        "type": "choice",
+        "prompt": "哪一句是正确的？",
+        "options": ["She running in the park.", "She is run in the park.", "She is running in the park.", "She are running in the park."],
+        "answer": "She is running in the park.",
+        "explain": "she 配 is，run 双写 n 加 ing → running。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出：“我正在找我的钥匙。”",
+        "tokens": ["my keys", "am", "I", "looking for"],
+        "answer": "I am looking for my keys.",
+        "explain": "I + am + looking for + my keys。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出疑问句：“你在等公交车吗？”",
+        "tokens": ["the bus", "you", "waiting for", "Are"],
+        "answer": "Are you waiting for the bus?",
+        "explain": "Are 提前 + you + waiting for + the bus?"
+      },
+      {
+        "type": "choice",
+        "prompt": "We ____ dinner right now. Call me later.",
+        "options": ["have", "are having", "is having", "having"],
+        "answer": "are having",
+        "explain": "right now 表示此时此刻，we 用 are having（have 去 e 加 ing）。"
+      }
+    ]
+  },
+  {
+    "id": "L06",
+    "stage": "阶段二 · 轻松表达时间",
+    "title": "一般过去时：昨天发生的事",
+    "subtitle": "轻松讲清已经结束的动作和经历",
+    "formula": "主语 + 动词过去式 · 否定 didn't + 原形 · 疑问 Did + 主语 + 原形?",
+    "mnemonic": "口诀：过去发生加 ed，特殊动词背常用；请出 did 就还原！",
+    "rules": [
+      "讲昨天、上周、刚才、去年已经发生完的事情，用一般过去时。",
+      "规则动词直接加 -ed（work → worked, finish → finished）。",
+      "最高频不规则动词记这组就够用大半日常：go→went, buy→bought, eat→ate, see→saw, have→had, get→got, make→made, take→took。",
+      "变否定用 didn't + 原形；变疑问用 Did 放句首 + 原形！be 动词过去式是 was / were。"
+    ],
+    "tableTitle": "零基础必背高频不规则过去式",
+    "tableHeaders": ["原形", "过去式", "中文", "高频搭配"],
+    "tableRows": [
+      ["go / come", "went / came", "去 / 来", "went home / came back"],
+      ["eat / drink", "ate / drank", "吃 / 喝", "ate lunch / drank tea"],
+      ["buy / pay", "bought / paid", "买 / 付", "bought bread / paid online"],
+      ["have / get", "had / got", "有 / 得到", "had a rest / got a job"],
+      ["see / make / take", "saw / made / took", "看见/做/拿", "saw a movie / took a bus"]
+    ],
+    "pitfalls": [
+      { "wrong": "I didn't went there.", "right": "I didn't go there.", "note": "didn't 已经说明是过去时了，后面动词必须变回原形 go！" },
+      { "wrong": "It rain yesterday.", "right": "It rained yesterday.", "note": "看到 yesterday / last week / ago，动词一定要变成过去式。" }
+    ],
+    "examples": [
+      { "en": "I finished my work early yesterday.", "zh": "我昨天早早做完工作了。", "focus": "finish → finished" },
+      { "en": "She bought a new cup online.", "zh": "她在网上买了个新杯子。", "focus": "buy → bought" },
+      { "en": "I didn't sleep well last night.", "zh": "我昨晚没睡好。", "focus": "didn't + sleep（原形）" },
+      { "en": "Did you eat lunch yet?", "zh": "你吃午饭了吗？", "focus": "Did + you + eat（原形）" },
+      { "en": "We were really happy yesterday.", "zh": "我们昨天真的很开心。", "focus": "are 的过去式是 were" }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt": "I ____ to the park yesterday afternoon.",
+        "options": ["go", "goes", "went", "going"],
+        "answer": "went",
+        "explain": "yesterday afternoon 是过去时间，go 的过去式是 went。"
+      },
+      {
+        "type": "choice",
+        "prompt": "She didn't ____ the message last night.",
+        "options": ["saw", "see", "sees", "seeing"],
+        "answer": "see",
+        "explain": "前面有了 didn't，后面的动词必须打回原形 see。"
+      },
+      {
+        "type": "choice",
+        "prompt": "Did you ____ some fruit at the market?",
+        "options": ["bought", "buy", "buys", "buying"],
+        "answer": "buy",
+        "explain": "疑问句用了 Did，后面动词保持原形 buy。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出：“我昨天买了一把雨伞。”",
+        "tokens": ["an umbrella", "bought", "yesterday", "I"],
+        "answer": "I bought an umbrella yesterday.",
+        "explain": "I + bought + an umbrella + yesterday。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出：“我昨晚没有看电视。”",
+        "tokens": ["watch TV", "last night", "I", "didn't"],
+        "answer": "I didn't watch TV last night.",
+        "explain": "I + didn't + 动词原形 watch TV + last night。"
+      },
+      {
+        "type": "choice",
+        "prompt": "It ____ very cold yesterday.",
+        "options": ["is", "are", "was", "were"],
+        "answer": "was",
+        "explain": "yesterday 表过去，it 对应的 be 动词过去式是 was。"
+      }
+    ]
+  },
+  {
+    "id": "L07",
+    "stage": "阶段二 · 轻松表达时间",
+    "title": "一般将来时：will 与 be going to",
+    "subtitle": "轻松聊明天的安排、计划和临时决定",
+    "formula": "will + 动词原形 · am/is/are going to + 动词原形",
+    "mnemonic": "口诀：临时决定/承诺用 will，提前打算用 going to，后面都跟原形！",
+    "rules": [
+      "最省心万能的未来表达：主语 + will + 动词原形（I'll call you later.）。",
+      "will 的否定是 won't（will not）；疑问把 Will 放句首。",
+      "早已计划好的打算，常说 am/is/are going to + 动词原形。",
+      "两种结构后面都永远跟【动词原形】，不用加 s 也不用变过去式。"
+    ],
+    "tableTitle": "will vs be going to",
+    "tableHeaders": ["场景", "更常用", "例句"],
+    "tableRows": [
+      ["临时决定 / 主动帮忙", "will ('ll)", "I will get it for you."],
+      ["做出承诺 / 预测", "will / won't", "It will rain soon."],
+      ["早就计划好的事", "be going to", "I'm going to visit my parents."]
+    ],
+    "pitfalls": [
+      { "wrong": "I will to go home soon.", "right": "I will go home soon.", "note": "will 后面直接跟动词原形，不要多加 to！" },
+      { "wrong": "She going to buy bread.", "right": "She is going to buy bread.", "note": "be going to 千万别漏掉前面的 am/is/are。" }
+    ],
+    "examples": [
+      { "en": "I will text you later.", "zh": "我稍后给你发消息。", "focus": "will + text（原形）" },
+      { "en": "It will probably rain tomorrow.", "zh": "明天大概会下雨。", "focus": "预测用 will" },
+      { "en": "Don't worry, I won't forget it.", "zh": "别担心，我不会忘的。", "focus": "will not 缩写 won't" },
+      { "en": "We are going to eat out tonight.", "zh": "我们今晚打算出去吃。", "focus": "计划用 are going to" },
+      { "en": "Will you be free this weekend?", "zh": "你这周末有空吗？", "focus": "Will 提前提问" }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt": "Wait a second, I ____ help you.",
+        "options": ["will", "am", "did", "was"],
+        "answer": "will",
+        "explain": "临时决定主动帮忙，用 will + 动词原形。"
+      },
+      {
+        "type": "choice",
+        "prompt": "选出正确的一句：",
+        "options": ["I will to call you.", "I will calls you.", "I will call you.", "I am will call you."],
+        "answer": "I will call you.",
+        "explain": "will 后面直接接动词原形 call，不加 to 也不加 s。"
+      },
+      {
+        "type": "choice",
+        "prompt": "She ____ going to start a new job next week.",
+        "options": ["am", "is", "are", "will"],
+        "answer": "is",
+        "explain": "be going to 结构需要搭配对应的 be 动词，she 配 is。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出：“我明天会完成它。”",
+        "tokens": ["tomorrow", "finish it", "I", "will"],
+        "answer": "I will finish it tomorrow.",
+        "explain": "I + will + 动词原形 finish it + tomorrow。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出：“我不会迟到的。”",
+        "tokens": ["late", "won't", "be", "I"],
+        "answer": "I won't be late.",
+        "explain": "late 是形容词，won't 后面要补上 be 原形。"
+      },
+      {
+        "type": "choice",
+        "prompt": "____ you join us for lunch tomorrow?",
+        "options": ["Will", "Are", "Did", "Does"],
+        "answer": "Will",
+        "explain": "询问明天的意愿/安排，且后面是原形动词 join，用 Will。"
+      }
+    ]
+  },
+  {
+    "id": "L08",
+    "stage": "阶段三 · 把句子说清楚",
+    "title": "名词单复数与冠词 a / an / the",
+    "subtitle": "零基础最容易漏掉的小帽子，三分钟摸清",
+    "formula": "泛指一个 a/an · 特指那个 the · 多个加 -s/-es",
+    "mnemonic": "口诀：首次泛指 a 或 an（看读音！），再次特指用 the！",
+    "rules": [
+      "英语里【可数名词单数】几乎从不“裸奔”，前面通常要戴帽子：a / an / the / my / this。",
+      "a 和 an 都表示“一个”：后面单词【开头读音】是元音音素（a/e/i/o/u 音）用 an（如 an apple, an hour），其余用 a（a cup, a useful tool）。",
+      "the 表示“双方都知道的那个”或第二次提到它（I bought a book. The book is easy.）。",
+      "不可数名词（water, coffee, rice, money, milk）没有复数，也不能直接加 a/an。"
+    ],
+    "tableTitle": "冠词与单复数对比",
+    "tableHeaders": ["情况", "正确示例", "常见误区"],
+    "tableRows": [
+      ["辅音开头泛指一个", "a book, a useful app", "a useful（读音 /juː/ 是辅音开头！）"],
+      ["元音开头泛指一个", "an apple, an email, an hour", "an hour（h 不发音）"],
+      ["双方都知道的特定物", "Close the door, please.", "特指眼前那扇门用 the"],
+      ["不可数物质", "some water, a cup of coffee", "不能说 a water / moneys"]
+    ],
+    "pitfalls": [
+      { "wrong": "I ate apple today.", "right": "I ate an apple today.", "note": "apple 是可数单数，不能裸奔，元音开头前面加 an。" },
+      { "wrong": "This is a orange.", "right": "This is an orange.", "note": "orange 是元音音素开头，用 an。" }
+    ],
+    "examples": [
+      { "en": "I bought a new bag yesterday.", "zh": "我昨天买了个新包。", "focus": "首次提到用 a" },
+      { "en": "The bag is very light.", "zh": "那个包很轻。", "focus": "再次提到用 the" },
+      { "en": "An apple a day is good.", "zh": "一天一个苹果挺好。", "focus": "apple 元音开头用 an" },
+      { "en": "Please open the window.", "zh": "请打开窗户。", "focus": "特指房间里的窗用 the" },
+      { "en": "We need some water and rice.", "zh": "我们需要一些水和米饭。", "focus": "不可数词用 some，不加 s" }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt": "Can I ask ____ question?",
+        "options": ["a", "an", "the", "不填"],
+        "answer": "a",
+        "explain": "泛指“一个问题”，question 辅音音素开头，用 a。"
+      },
+      {
+        "type": "choice",
+        "prompt": "Take ____ umbrella. It might rain.",
+        "options": ["a", "an", "some", "不填"],
+        "answer": "an",
+        "explain": "umbrella 以元音音素 /ʌ/ 开头，用 an。"
+      },
+      {
+        "type": "choice",
+        "prompt": "I drank ____ cup of tea. Then I drank some ____.",
+        "options": ["an / waters", "a / water", "a / a water", "the / moneys"],
+        "answer": "a / water",
+        "explain": "cup 用 a；water 不可数，不能加 a 或 s。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出：“这是一个好主意。”",
+        "tokens": ["good idea", "is", "a", "That"],
+        "answer": "That is a good idea.",
+        "explain": "good 辅音开头，前面用 a。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出：“请关上那扇门。”",
+        "tokens": ["door", "close", "the", "Please"],
+        "answer": "Please close the door.",
+        "explain": "特指眼前这扇门，用 the door。"
+      },
+      {
+        "type": "choice",
+        "prompt": "Wait for me for ____ hour.",
+        "options": ["a", "an", "the", "不填"],
+        "answer": "an",
+        "explain": "hour 的 h 不发音，开头读元音，所以说 an hour。"
+      }
+    ]
+  },
+  {
+    "id": "L09",
+    "stage": "阶段三 · 把句子说清楚",
+    "title": "代词全家桶：主格 / 宾格 / 所有格",
+    "subtitle": "彻底分清 I/me/my、he/him/his、she/her",
+    "formula": "动词前用主格 · 动词/介词后用宾格 · 名词前用所有格",
+    "mnemonic": "口诀：动前主，动介后宾，名词前面“谁的”！",
+    "rules": [
+      "放在句首或动词前面“发动作的人”用主格：I, you, he, she, it, we, they。",
+      "放在动词或介词（for/with/to/at）后面“接受动作的人”用宾格：me, you, him, her, it, us, them。",
+      "放在名词前面表达“谁的”用形容词性所有格：my, your, his, her, its, our, their。",
+      "最常见错误：不要说 Tell I / Call he / Give she，要说 Tell me / Call him / Give her！"
+    ],
+    "tableTitle": "代词三格速查表",
+    "tableHeaders": ["主格（动词前）", "宾格（动词/介词后）", "谁的（名词前）"],
+    "tableRows": [
+      ["I（我）", "me", "my"],
+      ["you（你/你们）", "you", "your"],
+      ["he（他）", "him", "his"],
+      ["she（她）", "her", "her"],
+      ["we（我们）", "us", "our"],
+      ["they（他们）", "them", "their"]
+    ],
+    "pitfalls": [
+      { "wrong": "Please help I.", "right": "Please help me.", "note": "help 是动词，后面的“我”要用宾格 me。" },
+      { "wrong": "Come with we.", "right": "Come with us.", "note": "with 是介词，后面的“我们”要用宾格 us。" }
+    ],
+    "examples": [
+      { "en": "She smiled at me.", "zh": "她对我笑了。", "focus": "动词前 She，介词 at 后 me" },
+      { "en": "Give him a hand, please.", "zh": "请帮他一下。", "focus": "动词后用 him" },
+      { "en": "We love our quiet home.", "zh": "我们爱我们安静的家。", "focus": "名词 home 前用 our" },
+      { "en": "Wait for them outside.", "zh": "在外面等他们。", "focus": "for 后用 them" },
+      { "en": "Can I use your phone?", "zh": "我能用一下你的手机吗？", "focus": "主格 I + 所有格 your" }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt": "Please send ____ the file later.",
+        "options": ["I", "me", "my", "mine"],
+        "answer": "me",
+        "explain": "send 是动词，后面的“我”必须用宾格 me。"
+      },
+      {
+        "type": "choice",
+        "prompt": "Do you know ____? That is Mr. Li.",
+        "options": ["he", "his", "him", "she"],
+        "answer": "him",
+        "explain": "know 是动词，后面接宾格 him。"
+      },
+      {
+        "type": "choice",
+        "prompt": "We often go out with ____.",
+        "options": ["they", "them", "their", "theirs"],
+        "answer": "them",
+        "explain": "with 是介词，介词后面接宾格 them。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出：“她告诉我真相。”",
+        "tokens": ["the truth", "me", "told", "She"],
+        "answer": "She told me the truth.",
+        "explain": "动词前主格 She，动词 told 后宾格 me。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出：“这是我最好的朋友。”",
+        "tokens": ["best friend", "is", "my", "He"],
+        "answer": "He is my best friend.",
+        "explain": "主格 He + is + 所有格 my + best friend。"
+      },
+      {
+        "type": "choice",
+        "prompt": "____ bag is on the chair.",
+        "options": ["She", "Her", "Herself", "I"],
+        "answer": "Her",
+        "explain": "名词 bag 前需要“她的”形容词性所有格 Her。"
+      }
+    ]
+  },
+  {
+    "id": "L10",
+    "stage": "阶段三 · 把句子说清楚",
+    "title": "时间与地点介词：in / on / at",
+    "subtitle": "一张金字塔口诀，彻底不再蒙这三个词",
+    "formula": "in（大范围） → on（具体某天/表面） → at（精准点）",
+    "mnemonic": "口诀：in 年 in 月 in 季节，on 加具体某一天，at 加钟点和瞬间！",
+    "rules": [
+      "【时间】：大块时间用 in（in 2026, in May, in the morning）；具体某一天用 on（on Monday, on Friday morning）；精确钟点用 at（at 9:00, at noon, at night）。",
+      "【地点】：封闭/大空间里面用 in（in China, in the room, in my bag）；紧贴表面用 on（on the table, on the wall, on the bus）；具体一点/场所用 at（at home, at work, at the station）。",
+      "遇到 today / tomorrow / yesterday / every day 时，前面【不要】再加 in/on/at！"
+    ],
+    "tableTitle": "in / on / at 黄金对照表",
+    "tableHeaders": ["介词", "时间", "地点"],
+    "tableRows": [
+      ["in（大/里面）", "in 2026 · in summer · in the morning", "in Shanghai · in the kitchen · in the box"],
+      ["on（天/表面）", "on Monday · on June 1st · on weekends", "on the table · on the screen · on the right"],
+      ["at（点/场所）", "at 7:30 · at noon · at night", "at home · at work · at the door"]
+    ],
+    "pitfalls": [
+      { "wrong": "See you on tomorrow.", "right": "See you tomorrow.", "note": "tomorrow / yesterday / today / next week 前面不加介词。" },
+      { "wrong": "The meeting starts in two o'clock.", "right": "The meeting starts at two o'clock.", "note": "具体钟点必须用 at！" }
+    ],
+    "examples": [
+      { "en": "I start work at nine.", "zh": "我九点开始工作。", "focus": "具体钟点 at nine" },
+      { "en": "Send the report on Friday.", "zh": "周五发报告。", "focus": "具体星期几 on Friday" },
+      { "en": "Your keys are in the bag.", "zh": "你的钥匙在包里。", "focus": "容器内部 in" },
+      { "en": "Put the cup on the desk.", "zh": "把杯子放在桌上。", "focus": "表面之上 on" },
+      { "en": "Meet me at the train station.", "zh": "在火车站见我。", "focus": "具体地点 at" }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt": "The train arrives ____ eight thirty.",
+        "options": ["in", "on", "at", "不填"],
+        "answer": "at",
+        "explain": "具体几点钟前面固定用 at。"
+      },
+      {
+        "type": "choice",
+        "prompt": "I am free ____ Sunday.",
+        "options": ["in", "on", "at", "不填"],
+        "answer": "on",
+        "explain": "星期几属于“具体某一天”，用 on。"
+      },
+      {
+        "type": "choice",
+        "prompt": "We will meet ____ next week.",
+        "options": ["in", "on", "at", "不填"],
+        "answer": "不填",
+        "explain": "next / last / every / this 开头的时间词前面不需要加介词。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出：“那本书在桌子上。”",
+        "tokens": ["the table", "on", "is", "The book"],
+        "answer": "The book is on the table.",
+        "explain": "放在物体表面用 on。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出：“她住在上海。”",
+        "tokens": ["Shanghai", "lives", "in", "She"],
+        "answer": "She lives in Shanghai.",
+        "explain": "大城市大空间前面用 in。"
+      },
+      {
+        "type": "choice",
+        "prompt": "There is cold milk ____ the fridge.",
+        "options": ["in", "on", "at", "to"],
+        "answer": "in",
+        "explain": "在冰箱内部空间里用 in。"
+      }
+    ]
+  },
+  {
+    "id": "L11",
+    "stage": "阶段四 · 把句子说自然",
+    "title": "情态动词：can / should / would like",
+    "subtitle": "表达“能、应该、想要”以及礼貌请求",
+    "formula": "主语 + can / could / should / must + 动词原形",
+    "mnemonic": "口诀：情态动词真省心，不分单复后跟原形！",
+    "rules": [
+      "情态动词不会随 he/she/it 变化（永远不说 cans / shoulds），后面永远直接跟【动词原形】。",
+      "can / could：表示能力（I can read it.）或请求（Could you repeat that? — could 更礼貌！）。",
+      "should：表示友好建议（You should rest tonight.）。",
+      "would like：比 want 更礼貌自然的“想要”（I would like a cup of tea.）。"
+    ],
+    "tableTitle": "高频情态动词速查",
+    "tableHeaders": ["词", "含义", "高频例句"],
+    "tableRows": [
+      ["can / can't", "能 / 不能", "I can help you. / I can't find it."],
+      ["could", "可以吗（更礼貌）", "Could you speak slowly?"],
+      ["should / shouldn't", "应该 / 不应该", "You should drink more water."],
+      ["would like", "想要（礼貌）", "Would you like some coffee?"]
+    ],
+    "pitfalls": [
+      { "wrong": "She can speaks English.", "right": "She can speak English.", "note": "can 后面无论主语是谁，都必须接动词原形 speak。" },
+      { "wrong": "You should to sleep early.", "right": "You should sleep early.", "note": "can / should / must 后面不要加 to！" }
+    ],
+    "examples": [
+      { "en": "Can you hear me clearly?", "zh": "你能听清我说话吗？", "focus": "Can 放句首提问" },
+      { "en": "Could you say that again?", "zh": "你能再说一遍吗？", "focus": "Could 更礼貌" },
+      { "en": "You should take a short break.", "zh": "你应该休息一下。", "focus": "should + 动词原形" },
+      { "en": "I would like some warm water.", "zh": "我想要点温水。", "focus": "礼貌点单/表达想要" },
+      { "en": "We must finish this today.", "zh": "我们今天必须做完这个。", "focus": "must + 原形" }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt": "He can ____ very well.",
+        "options": ["cooks", "cook", "to cook", "cooking"],
+        "answer": "cook",
+        "explain": "can 后面永远直接接动词原形 cook。"
+      },
+      {
+        "type": "choice",
+        "prompt": "想礼貌地问服务员/同事“你要喝点茶吗？”，哪句最自然？",
+        "options": ["You want tea?", "Would you like some tea?", "Do you should tea?", "Are you like tea?"],
+        "answer": "Would you like some tea?",
+        "explain": "Would you like ...? 是最地道礼貌的日常询问句型。"
+      },
+      {
+        "type": "choice",
+        "prompt": "You look tired. You ____ get more sleep.",
+        "options": ["should", "should to", "are", "does"],
+        "answer": "should",
+        "explain": "给对方建议“应该”用 should，后面直接跟原形 get。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出：“你能帮我一下吗？”",
+        "tokens": ["me", "Can", "help", "you"],
+        "answer": "Can you help me?",
+        "explain": "Can + you + help + me?"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出：“你应该多喝水。”",
+        "tokens": ["more water", "drink", "should", "You"],
+        "answer": "You should drink more water.",
+        "explain": "You + should + drink + more water。"
+      },
+      {
+        "type": "choice",
+        "prompt": "____ you speak a little slowly, please?",
+        "options": ["Could", "Are", "Does", "Have"],
+        "answer": "Could",
+        "explain": "Could you ... please? 是超实用的礼貌请求句式。"
+      }
+    ]
+  },
+  {
+    "id": "L12",
+    "stage": "阶段四 · 把句子说自然",
+    "title": "连接词与比较级：because / but / better",
+    "subtitle": "把两句短话串起来，表达瞬间更地道",
+    "formula": "and(并列) · but(转折) · because(因为) · so(所以) · A is -er/more than B",
+    "mnemonic": "口诀：because 和 so 不牵手，short 加 er，long 用 more！",
+    "rules": [
+      "连接两句话：and（而且）, but（但是）, because（因为）, so（所以）。",
+      "英语超级大忌：中文说「因为……所以……」，英语【只能二选一】！要么只写 because，要么只写 so。",
+      "形容词比较级：短词（1 个音节）尾巴加 -er（fast→faster, big→bigger）；长词前面加 more（more useful, more expensive）。",
+      "记两个不规则高频比较级：good → better（更好），bad → worse（更差）。"
+    ],
+    "tableTitle": "常见比较级与连接词",
+    "tableHeaders": ["原词/连接词", "变化/含义", "实用例句"],
+    "tableRows": [
+      ["because / so", "因为 / 所以（二选一）", "I stayed home because it rained."],
+      ["short / fast / easy", "shorter / faster / easier", "This way is easier."],
+      ["useful / comfortable", "more useful / more comfortable", "This chair is more comfortable."],
+      ["good / bad", "better / worse（特殊）", "Today feels much better."]
+    ],
+    "pitfalls": [
+      { "wrong": "Because it rained, so I stayed home.", "right": "Because it rained, I stayed home.", "note": "英语里 because 和 so 不能同时出现在一句话里！" },
+      { "wrong": "This phone is more good than that one.", "right": "This phone is better than that one.", "note": "good 的比较级是 better，不是 more good。" }
+    ],
+    "examples": [
+      { "en": "It is small, but it is very useful.", "zh": "它很小，但是非常有用。", "focus": "but 表转折" },
+      { "en": "I drank water because I was thirsty.", "zh": "我喝了水，因为我渴了。", "focus": "只用 because，不加 so" },
+      { "en": "I was tired, so I went to bed early.", "zh": "我累了，所以我早早睡了。", "focus": "只用 so，不加 because" },
+      { "en": "This step is easier than before.", "zh": "这一步比之前更简单。", "focus": "easy → easier + than" },
+      { "en": "Your English is getting better!", "zh": "你的英语正在变得更好！", "focus": "good → better" }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt": "哪一句语法最地道？",
+        "options": ["Because I am busy, so I can't go.", "I am busy, so I can't go.", "Because I am busy, but I can't go.", "I am busy because I can't go."],
+        "answer": "I am busy, so I can't go.",
+        "explain": "because 和 so 不能同时用，这里表达“忙，所以去不了”，用 so。"
+      },
+      {
+        "type": "choice",
+        "prompt": "Online shopping is ____ than going out.",
+        "options": ["convenient", "more convenient", "convenienter", "most convenient"],
+        "answer": "more convenient",
+        "explain": "convenient 是多音节长形容词，比较级在前面加 more。"
+      },
+      {
+        "type": "choice",
+        "prompt": "I feel ____ today than yesterday.",
+        "options": ["good", "gooder", "more good", "better"],
+        "answer": "better",
+        "explain": "good 的比较级是特殊变化 better。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出：“它便宜，但是质量很好。”",
+        "tokens": ["quality is good", "but", "the", "It is cheap,"],
+        "answer": "It is cheap, but the quality is good.",
+        "explain": "前后意思转折，中间用 but 连接。"
+      },
+      {
+        "type": "order",
+        "prompt": "请拼出：“我喜欢今天，因为天气很好。”",
+        "tokens": ["the weather is nice", "because", "I like today"],
+        "answer": "I like today because the weather is nice.",
+        "explain": "直接用 because 引出原因。"
+      },
+      {
+        "type": "choice",
+        "prompt": "My bag is small, ____ it holds a lot.",
+        "options": ["because", "so", "but", "or"],
+        "answer": "but",
+        "explain": "“小”和“能装很多”是转折关系，用 but。"
+      }
+    ]
+  }
+]
