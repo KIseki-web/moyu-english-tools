@@ -1,0 +1,440 @@
+level	word	ipa	syllable	pos	meaning	example	example_zh
+L1	time	/taɪm/	time	n.	时间	What time is it now?	现在几点了？
+L1	day	/deɪ/	day	n.	一天；白天	Have a nice day!	祝你今天愉快！
+L1	year	/jɪr/	year	n.	年	See you next year.	明年见。
+L1	week	/wiːk/	week	n.	星期；周	I work five days a week.	我每周工作五天。
+L1	today	/təˈdeɪ/	to-day	adv.	今天	I feel great today.	我今天感觉很好。
+L1	tomorrow	/təˈmɔːroʊ/	to-mor-row	adv.	明天	Call me tomorrow morning.	明天早上给我打电话。
+L1	yesterday	/ˈjestərdeɪ/	yes-ter-day	adv.	昨天	It rained yesterday.	昨天下雨了。
+L1	morning	/ˈmɔːrnɪŋ/	morn-ing	n.	早上	Good morning, everyone.	大家早上好。
+L1	night	/naɪt/	night	n.	夜晚	Sleep well at night.	晚上睡好。
+L1	now	/naʊ/	now	adv.	现在	We can start now.	我们现在可以开始了。
+L1	soon	/suːn/	soon	adv.	很快；不久	Dinner will be ready soon.	晚饭很快就好了。
+L1	later	/ˈleɪtər/	la-ter	adv.	稍后；以后	I will text you later.	我稍后给你发消息。
+L1	always	/ˈɔːlweɪz/	al-ways	adv.	总是	She is always on time.	她总是很准时。
+L1	often	/ˈɔːfən/	of-ten	adv.	经常	I often drink green tea.	我经常喝绿茶。
+L1	never	/ˈnevər/	nev-er	adv.	从不	He never gives up.	他从不放弃。
+L1	sometimes	/ˈsʌmtaɪmz/	some-times	adv.	有时	Sometimes I walk home.	我有时走路回家。
+L1	already	/ɔːlˈredi/	al-read-y	adv.	已经	I already finished my work.	我已经做完工作了。
+L1	still	/stɪl/	still	adv.	仍然；还	Are you still at home?	你还在家吗？
+L1	yet	/jet/	yet	adv.	还（没）	Not yet, please wait.	还没有，请等等。
+L1	early	/ˈɜːrli/	ear-ly	adj.	早的	I wake up early.	我起得很早。
+L1	late	/leɪt/	late	adj.	迟的；晚的	Sorry I am late.	抱歉我迟到了。
+L1	water	/ˈwɔːtər/	wa-ter	n.	水	Drink more water every day.	每天多喝水。
+L1	food	/fuːd/	food	n.	食物	This food smells good.	这食物闻起来很香。
+L1	coffee	/ˈkɔːfi/	cof-fee	n.	咖啡	One cup of coffee, please.	请给我一杯咖啡。
+L1	tea	/tiː/	tea	n.	茶	Would you like some tea?	你要喝点茶吗？
+L1	bread	/bred/	bread	n.	面包	I eat bread for breakfast.	我早餐吃面包。
+L1	milk	/mɪlk/	milk	n.	牛奶	There is milk in the fridge.	冰箱里有牛奶。
+L1	apple	/ˈæpəl/	ap-ple	n.	苹果	An apple a day is good.	一天一苹果挺好。
+L1	rice	/raɪs/	rice	n.	米饭	I want a bowl of rice.	我想要一碗米饭。
+L1	money	/ˈmʌni/	mon-ey	n.	钱	Save some money each month.	每个月存点钱。
+L1	home	/hoʊm/	home	n.	家	I am going home now.	我现在回家了。
+L1	house	/haʊs/	house	n.	房子	They live in a big house.	他们住在一栋大房子里。
+L1	room	/ruːm/	room	n.	房间	This room is very bright.	这个房间很明亮。
+L1	door	/dɔːr/	door	n.	门	Please close the door.	请关上门。
+L1	window	/ˈwɪndoʊ/	win-dow	n.	窗户	Open the window for fresh air.	开窗透透气。
+L1	bed	/bed/	bed	n.	床	It is time for bed.	该睡觉了。
+L1	chair	/tʃer/	chair	n.	椅子	Take a chair and sit.	拉把椅子坐吧。
+L1	table	/ˈteɪbəl/	ta-ble	n.	桌子	Put the book on the table.	把书放在桌子上。
+L1	phone	/foʊn/	phone	n.	手机；电话	Where is my phone?	我的手机在哪？
+L1	book	/bʊk/	book	n.	书	I love reading this book.	我喜欢读这本书。
+L1	bag	/bæɡ/	bag	n.	包；袋子	Your bag is on the sofa.	你的包在沙发上。
+L1	key	/kiː/	key	n.	钥匙；关键	Do you have the car key?	你有车钥匙吗？
+L1	car	/kɑːr/	car	n.	汽车	His car is red.	他的车是红色的。
+L1	bus	/bʌs/	bus	n.	公交车	I take the bus to work.	我坐公交车上班。
+L1	road	/roʊd/	road	n.	马路；道路	Cross the road carefully.	小心过马路。
+L1	city	/ˈsɪti/	cit-y	n.	城市	Shanghai is a busy city.	上海是一座繁忙的城市。
+L1	place	/pleɪs/	place	n.	地方	This is a quiet place.	这是个安静的地方。
+L1	way	/weɪ/	way	n.	路；方式	Show me the way, please.	请给我指一下路。
+L1	name	/neɪm/	name	n.	名字	What is your name?	你叫什么名字？
+L1	friend	/frend/	friend	n.	朋友	He is my best friend.	他是我最好的朋友。
+L1	family	/ˈfæməli/	fam-i-ly	n.	家庭；家人	I love my family.	我爱我的家人。
+L1	people	/ˈpiːpəl/	peo-ple	n.	人们	Many people like music.	很多人喜欢音乐。
+L1	man	/mæn/	man	n.	男人	That man is my teacher.	那位男士是我的老师。
+L1	woman	/ˈwʊmən/	wom-an	n.	女人	The woman smiled at me.	那位女士对我笑了。
+L1	child	/tʃaɪld/	child	n.	孩子	The child is playing outside.	孩子在外面玩。
+L1	work	/wɜːrk/	work	n./v.	工作	I start work at nine.	我九点开始工作。
+L1	job	/dʒɑːb/	job	n.	职业；差事	She got a new job.	她找到了一份新工作。
+L1	school	/skuːl/	school	n.	学校	The kids walk to school.	孩子们走路去学校。
+L1	shop	/ʃɑːp/	shop	n.	商店	The shop opens at ten.	这家店十点开门。
+L1	life	/laɪf/	life	n.	生活；生命	Enjoy your simple life.	享受简单的生活。
+L1	world	/wɜːrld/	world	n.	世界	The world is so big.	世界真大。
+L1	hand	/hænd/	hand	n.	手	Wash your hands first.	先洗手。
+L1	head	/hed/	head	n.	头	My head hurts a little.	我头有点疼。
+L1	eye	/aɪ/	eye	n.	眼睛	Rest your eyes for a minute.	让眼睛休息一分钟。
+L1	heart	/hɑːrt/	heart	n.	心；心脏	She has a kind heart.	她有一颗善良的心。
+L1	word	/wɜːrd/	word	n.	单词；话语	Learn one new word today.	今天学一个新单词。
+L1	question	/ˈkwestʃən/	ques-tion	n.	问题；提问	Can I ask a question?	我可以问个问题吗？
+L1	answer	/ˈænsər/	an-swer	n./v.	回答；答案	I know the answer.	我知道答案。
+L1	problem	/ˈprɑːbləm/	prob-lem	n.	问题；麻烦	No problem at all.	完全没问题。
+L1	idea	/aɪˈdɪə/	i-de-a	n.	想法；主意	That is a good idea.	这是个好主意。
+L1	thing	/θɪŋ/	thing	n.	东西；事情	One thing at a time.	一次做一件事。
+L1	part	/pɑːrt/	part	n.	部分	This is the best part.	这是最棒的部分。
+L1	side	/saɪd/	side	n.	边；一侧	Walk on the right side.	靠右边走。
+L1	number	/ˈnʌmbər/	num-ber	n.	数字；号码	Write down your phone number.	写下你的电话号码。
+L1	color	/ˈkʌlər/	col-or	n.	颜色	Blue is my favorite color.	蓝色是我最喜欢的颜色。
+L1	sound	/saʊnd/	sound	n./v.	声音；听起来	That sounds really nice.	听起来真不错。
+L1	sun	/sʌn/	sun	n.	太阳	The sun is bright today.	今天阳光很明媚。
+L1	rain	/reɪn/	rain	n./v.	雨；下雨	Take an umbrella for the rain.	带把伞防下雨。
+L1	wind	/wɪnd/	wind	n.	风	The wind feels cool.	风吹着很凉爽。
+L1	tree	/triː/	tree	n.	树	Birds sit in the tree.	鸟儿停在树上。
+L1	go	/ɡoʊ/	go	v.	去	Let us go together.	我们一起去吧。
+L1	come	/kʌm/	come	v.	来	Please come inside.	请进来。
+L1	get	/ɡet/	get	v.	得到；到达	I will get it for you.	我去帮你拿。
+L1	make	/meɪk/	make	v.	做；制造	Let me make some tea.	我来泡点茶。
+L1	take	/teɪk/	take	v.	拿；花费	Take your time.	慢慢来，不着急。
+L1	give	/ɡɪv/	give	v.	给	Give me a hand, please.	请帮我一下。
+L1	put	/pʊt/	put	v.	放	Put it right here.	就放这儿吧。
+L1	see	/siː/	see	v.	看见；明白	I see what you mean.	我明白你的意思。
+L1	look	/lʊk/	look	v.	看	Look at the blue sky.	看那蓝天。
+L1	watch	/wɑːtʃ/	watch	v.	观看；手表	We watch a movie tonight.	我们今晚看电影。
+L1	hear	/hɪr/	hear	v.	听见	Can you hear me clearly?	你能听清我说话吗？
+L1	listen	/ˈlɪsən/	lis-ten	v.	听；倾听	Listen to this soft song.	听听这首轻柔的歌。
+L1	say	/seɪ/	say	v.	说	Say it slowly, please.	请说慢一点。
+L1	speak	/spiːk/	speak	v.	讲（语言）	I want to speak English.	我想说英语。
+L1	tell	/tel/	tell	v.	告诉	Tell me the truth.	告诉我实话。
+L1	ask	/æsk/	ask	v.	问；请求	Feel free to ask me.	随时问我。
+L1	read	/riːd/	read	v.	阅读	I read before sleeping.	我睡前看书。
+L1	write	/raɪt/	write	v.	写	Write it down now.	现在就写下来。
+L1	learn	/lɜːrn/	learn	v.	学习	It is fun to learn.	学习很有趣。
+L1	know	/noʊ/	know	v.	知道；认识	I know this song.	我知道这首歌。
+L1	think	/θɪŋk/	think	v.	想；认为	I think you are right.	我觉得你是对的。
+L1	want	/wɑːnt/	want	v.	想要	I want a short break.	我想休息一下。
+L1	need	/niːd/	need	v.	需要	Do you need any help?	你需要帮忙吗？
+L1	like	/laɪk/	like	v./prep.	喜欢；像	I really like this color.	我真的很喜欢这个颜色。
+L1	love	/lʌv/	love	v.	爱；非常喜欢	I love sunny mornings.	我爱晴朗的早晨。
+L1	feel	/fiːl/	feel	v.	感觉	I feel tired today.	我今天觉得累。
+L1	try	/traɪ/	try	v.	尝试	Just try one more time.	再试一次吧。
+L1	use	/juːz/	use	v.	使用	Can I use your pen?	我能用一下你的笔吗？
+L1	find	/faɪnd/	find	v.	找到；发现	I cannot find my keys.	我找不到钥匙了。
+L1	keep	/kiːp/	keep	v.	保持；保留	Keep going, you got this.	继续加油，你可以的。
+L1	help	/help/	help	v./n.	帮助	Thanks for your help.	谢谢你的帮助。
+L1	start	/stɑːrt/	start	v.	开始	Let us start from zero.	我们从零开始吧。
+L1	stop	/stɑːp/	stop	v.	停止	Please stop and rest.	请停下来歇会儿。
+L1	open	/ˈoʊpən/	o-pen	v./adj.	打开；开着的	Open the box slowly.	慢慢打开盒子。
+L1	close	/kloʊz/	close	v./adj.	关闭；近的	Close the app after work.	下班后关掉软件。
+L1	buy	/baɪ/	buy	v.	买	I need to buy fruit.	我需要去买水果。
+L1	pay	/peɪ/	pay	v.	付款	Can I pay by phone?	我可以手机付款吗？
+L1	eat	/iːt/	eat	v.	吃	Did you eat lunch yet?	你吃午饭了吗？
+L1	drink	/drɪŋk/	drink	v.	喝	Drink some warm water.	喝点温水。
+L1	sleep	/sliːp/	sleep	v./n.	睡觉	I need more sleep.	我需要多睡会儿。
+L1	sit	/sɪt/	sit	v.	坐	Please sit down here.	请坐这里。
+L1	stand	/stænd/	stand	v.	站	Stand up and stretch.	站起来伸个懒腰。
+L1	walk	/wɔːk/	walk	v.	走路；散步	Let us walk in the park.	我们去公园散步吧。
+L1	run	/rʌn/	run	v.	跑；运行	I run every morning.	我每天早上跑步。
+L1	wait	/weɪt/	wait	v.	等待	Wait for me a second.	等我一秒钟。
+L1	call	/kɔːl/	call	v.	打电话；称呼	I will call you back.	我等会儿回你电话。
+L1	send	/send/	send	v.	发送；寄	Send me the file later.	稍后把文件发我。
+L1	show	/ʃoʊ/	show	v.	展示；给看	Show me your photo.	给我看看你的照片。
+L1	turn	/tɜːrn/	turn	v.	转动；变成	Turn left at the corner.	在拐角处左转。
+L1	leave	/liːv/	leave	v.	离开；留下	I leave work at six.	我六点下班。
+L1	stay	/steɪ/	stay	v.	停留；待着	Stay warm outside.	在外面注意保暖。
+L1	live	/lɪv/	live	v.	居住；生活	Where do you live?	你住在哪里？
+L1	play	/pleɪ/	play	v.	玩；播放	Play some soft music.	放点轻音乐吧。
+L1	bring	/brɪŋ/	bring	v.	带来	Bring your coat with you.	随身带上外套。
+L1	hold	/hoʊld/	hold	v.	拿住；等一下	Hold on a minute.	稍等一分钟。
+L1	move	/muːv/	move	v.	移动；搬家	Move the chair closer.	把椅子移近一点。
+L1	change	/tʃeɪndʒ/	change	v./n.	改变；零钱	Small steps change everything.	小步改变一切。
+L1	remember	/rɪˈmembər/	re-mem-ber	v.	记住；记得	Remember to lock the door.	记得锁门。
+L1	forget	/fərˈɡet/	for-get	v.	忘记	Do not forget your lunch.	别忘了你的午饭。
+L1	begin	/bɪˈɡɪn/	be-gin	v.	开始	The class begins at eight.	课程八点开始。
+L1	finish	/ˈfɪnɪʃ/	fin-ish	v.	完成	I will finish it today.	我今天会完成它。
+L1	clean	/kliːn/	clean	v./adj.	打扫；干净的	Keep your desk clean.	保持桌面整洁。
+L1	wash	/wɑːʃ/	wash	v.	洗	I need to wash clothes.	我需要洗衣服。
+L1	cook	/kʊk/	cook	v.	做饭	She cooks really well.	她做饭特别好吃。
+L1	cut	/kʌt/	cut	v.	切；剪	Cut the cake in half.	把蛋糕切成两半。
+L1	good	/ɡʊd/	good	adj.	好的	You did a good job.	你做得很好。
+L1	bad	/bæd/	bad	adj.	坏的	Not a bad idea.	主意不算坏。
+L1	big	/bɪɡ/	big	adj.	大的	That is a big step.	那是很大的一步。
+L1	small	/smɔːl/	small	adj.	小的	Start with a small goal.	从一个小目标开始。
+L1	new	/nuː/	new	adj.	新的	I bought a new cup.	我买了个新杯子。
+L1	old	/oʊld/	old	adj.	旧的；老的	How old are you?	你多大了？
+L1	long	/lɔːŋ/	long	adj.	长的	It is a long story.	说来话长。
+L1	short	/ʃɔːrt/	short	adj.	短的；矮的	Take a short nap.	小睡一会儿。
+L1	hot	/hɑːt/	hot	adj.	热的	The soup is too hot.	汤太烫了。
+L1	cold	/koʊld/	cold	adj.	冷的	It is cold outside today.	今天外面很冷。
+L1	warm	/wɔːrm/	warm	adj.	温暖的	The room feels warm.	房间感觉很暖和。
+L1	cool	/kuːl/	cool	adj.	凉爽的；酷	That looks very cool.	看起来很酷。
+L1	fast	/fæst/	fast	adj./adv.	快的	Time goes so fast.	时间过得真快。
+L1	slow	/sloʊ/	slow	adj.	慢的	Slow progress is still progress.	慢也是在进步。
+L1	easy	/ˈiːzi/	eas-y	adj.	容易的	This step is easy.	这一步很简单。
+L1	hard	/hɑːrd/	hard	adj.	难的；努力	Keep working hard.	继续努力。
+L1	happy	/ˈhæpi/	hap-py	adj.	开心的	I am happy to help.	我很乐意帮忙。
+L1	sad	/sæd/	sad	adj.	难过的	Do not feel sad.	别难过。
+L1	tired	/ˈtaɪərd/	tired	adj.	累的	You look a bit tired.	你看起来有点累。
+L1	hungry	/ˈhʌŋɡri/	hun-gry	adj.	饿的	I am getting hungry.	我有点饿了。
+L1	busy	/ˈbɪzi/	bus-y	adj.	忙的	Are you busy right now?	你现在忙吗？
+L1	free	/friː/	free	adj.	空闲的；免费	I am free this weekend.	我这周末有空。
+L1	ready	/ˈredi/	read-y	adj.	准备好的	Are you ready to go?	你准备好走了吗？
+L1	sure	/ʃʊr/	sure	adj.	确定；当然	Sure, no problem.	当然，没问题。
+L1	right	/raɪt/	right	adj.	对的；右边	You are right about that.	那件事你说得对。
+L1	wrong	/rɔːŋ/	wrong	adj.	错的	Something feels wrong.	感觉哪里不对劲。
+L1	same	/seɪm/	same	adj.	相同的	We want the same thing.	我们想要一样的东西。
+L1	different	/ˈdɪfrənt/	dif-fer-ent	adj.	不同的	Every day is different.	每天都不一样。
+L1	simple	/ˈsɪmpəl/	sim-ple	adj.	简单的	Keep it short and simple.	保持简短明了。
+L1	quiet	/ˈkwaɪət/	qui-et	adj.	安静的	Please keep quiet here.	请在这里保持安静。
+L1	kind	/kaɪnd/	kind	adj./n.	善良的；种类	You are so kind.	你真善良。
+L1	safe	/seɪf/	safe	adj.	安全的	Drive safe on the way.	路上开车注意安全。
+L1	full	/fʊl/	full	adj.	满的；饱的	Thank you, I am full.	谢谢，我吃饱了。
+L1	empty	/ˈempti/	emp-ty	adj.	空的	The glass is empty.	杯子空了。
+L1	near	/nɪr/	near	adj./prep.	近的；在附近	Is there a bank near here?	这附近有银行吗？
+L1	far	/fɑːr/	far	adj./adv.	远的	It is not far away.	离得不远。
+L1	true	/truː/	true	adj.	真实的	Is this news true?	这消息是真的吗？
+L1	fine	/faɪn/	fine	adj.	好；没事	Everything is fine now.	现在一切都好。
+L1	nice	/naɪs/	nice	adj.	美好的；友好	Nice to meet you.	很高兴见到你。
+L1	important	/ɪmˈpɔːrtənt/	im-por-tant	adj.	重要的	Health is very important.	健康很重要。
+L1	very	/ˈveri/	ver-y	adv.	非常	Thank you very much.	非常感谢。
+L1	really	/ˈrɪəli/	re-al-ly	adv.	真的；很	I really appreciate it.	我真的很感激。
+L1	maybe	/ˈmeɪbi/	may-be	adv.	也许；可能	Maybe we can go tomorrow.	也许我们明天可以去。
+L1	enough	/ɪˈnʌf/	e-nough	adj./adv.	足够	We have enough time.	我们时间足够。
+L1	almost	/ˈɔːlmoʊst/	al-most	adv.	几乎；差不多	We are almost there.	我们快到了。
+L1	again	/əˈɡen/	a-gain	adv.	再一次	Please say it again.	请再说一遍。
+L1	together	/təˈɡeðər/	to-geth-er	adv.	一起	Let us eat lunch together.	我们一起吃午饭吧。
+L1	only	/ˈoʊnli/	on-ly	adv.	只有；仅仅	It takes only five minutes.	只需要五分钟。
+L1	because	/bɪˈkɔːz/	be-cause	conj.	因为	I stayed home because of rain.	因为下雨我待在家里。
+L1	however	/haʊˈevər/	how-ev-er	adv.	然而；不过	It is hard; however, I will try.	有点难，但我会试试。
+L1	before	/bɪˈfɔːr/	be-fore	prep.	在……之前	Check twice before you send.	发送前检查两遍。
+L1	after	/ˈæftər/	af-ter	prep.	在……之后	Call me after lunch.	午饭后给我打电话。
+L1	between	/bɪˈtwiːn/	be-tween	prep.	在……之间	Sit between me and Sam.	坐在我和山姆之间。
+L1	without	/wɪˈðaʊt/	with-out	prep.	没有	No tea without hot water.	没热水泡不了茶。
+L1	actually	/ˈæktʃuəli/	ac-tu-al-ly	adv.	其实；实际上	Actually, it is quite easy.	其实它挺简单的。
+L1	probably	/ˈprɑːbəbli/	prob-a-bly	adv.	大概；很可能	It will probably rain soon.	大概很快要下雨了。
+L2	breakfast	/ˈbrekfəst/	break-fast	n.	早餐	Do not skip breakfast.	别不吃早饭。
+L2	lunch	/lʌntʃ/	lunch	n.	午餐	What is for lunch today?	今天午饭吃什么？
+L2	dinner	/ˈdɪnər/	din-ner	n.	晚餐	Dinner is ready now.	晚饭准备好了。
+L2	kitchen	/ˈkɪtʃən/	kitch-en	n.	厨房	She is in the kitchen.	她在厨房里。
+L2	bedroom	/ˈbedruːm/	bed-room	n.	卧室	My bedroom is small but cozy.	我卧室虽小但很舒服。
+L2	bathroom	/ˈbæθruːm/	bath-room	n.	洗手间；浴室	Where is the bathroom?	洗手间在哪里？
+L2	fridge	/frɪdʒ/	fridge	n.	冰箱	Put the juice in the fridge.	把果汁放进冰箱。
+L2	clothes	/kloʊðz/	clothes	n.	衣服	Hang your clothes to dry.	把衣服晾干。
+L2	shoes	/ʃuːz/	shoes	n.	鞋子	These shoes are comfortable.	这双鞋很舒服。
+L2	jacket	/ˈdʒækɪt/	jack-et	n.	夹克；外套	Wear a jacket at night.	晚上穿件外套。
+L2	umbrella	/ʌmˈbrelə/	um-brel-la	n.	雨伞	Do not forget your umbrella.	别忘了带雨伞。
+L2	wallet	/ˈwɑːlɪt/	wal-let	n.	钱包	He left his wallet at home.	他把钱包落家里了。
+L2	ticket	/ˈtɪkɪt/	tick-et	n.	票	Show your ticket at the gate.	在检票口出示票。
+L2	airport	/ˈerpɔːrt/	air-port	n.	机场	We arrived at the airport early.	我们早早到了机场。
+L2	station	/ˈsteɪʃən/	sta-tion	n.	车站	Meet me at the train station.	在火车站见我。
+L2	hotel	/hoʊˈtel/	ho-tel	n.	酒店	The hotel is near the park.	酒店在公园附近。
+L2	weather	/ˈweðər/	weath-er	n.	天气	How is the weather today?	今天天气怎么样？
+L2	weekend	/ˈwiːkend/	week-end	n.	周末	Any plans for the weekend?	周末有什么计划？
+L2	holiday	/ˈhɑːlədeɪ/	hol-i-day	n.	假期；节日	We have a three-day holiday.	我们有三天假期。
+L2	traffic	/ˈtræfɪk/	traf-fic	n.	交通；堵车	The morning traffic is heavy.	早高峰很堵。
+L2	street	/striːt/	street	n.	街道	There is a cafe down the street.	街那头有家咖啡馆。
+L2	market	/ˈmɑːrkɪt/	mar-ket	n.	市场	Fresh eggs are at the market.	市场里有新鲜鸡蛋。
+L2	price	/praɪs/	price	n.	价格	What is the price of this?	这个多少钱？
+L2	receipt	/rɪˈsiːt/	re-ceipt	n.	小票；收据	Keep the receipt just in case.	留着小票以防万一。
+L2	discount	/ˈdɪskaʊnt/	dis-count	n.	折扣	Is there any discount today?	今天有折扣吗？
+L2	cash	/kæʃ/	cash	n.	现金	Do you accept cash?	你们收现金吗？
+L2	card	/kɑːrd/	card	n.	卡片；银行卡	I paid by credit card.	我用信用卡付的款。
+L2	order	/ˈɔːrdər/	or-der	n./v.	订单；点餐	Your order is on the way.	你的订单已经在路上了。
+L2	refund	/ˈriːfʌnd/	re-fund	n./v.	退款	I would like a refund.	我想申请退款。
+L2	delivery	/dɪˈlɪvəri/	de-liv-er-y	n.	配送；快递	Free delivery over thirty dollars.	满三十美元免运费。
+L2	package	/ˈpækɪdʒ/	pack-age	n.	包裹	Your package arrived this morning.	你的包裹今早到了。
+L2	size	/saɪz/	size	n.	尺寸；尺码	Do you have a larger size?	你们有大一号的吗？
+L2	quality	/ˈkwɑːləti/	qual-i-ty	n.	质量	Good quality lasts longer.	好质量用得更久。
+L2	choice	/tʃɔɪs/	choice	n.	选择	It is your choice.	这是你的选择。
+L2	message	/ˈmesɪdʒ/	mes-sage	n.	消息；留言	I sent you a message.	我给你发了条消息。
+L2	email	/ˈiːmeɪl/	e-mail	n.	电子邮件	Check your email later.	稍后查收你的邮件。
+L2	meeting	/ˈmiːtɪŋ/	meet-ing	n.	会议	The meeting starts at two.	会议两点开始。
+L2	office	/ˈɔːfɪs/	of-fice	n.	办公室	He left the office early.	他提前离开办公室了。
+L2	boss	/bɔːs/	boss	n.	老板；上司	My boss is very friendly.	我老板很友善。
+L2	team	/tiːm/	team	n.	团队	Great work, team!	团队干得漂亮！
+L2	plan	/plæn/	plan	n./v.	计划	Let us make a simple plan.	我们做个简单计划。
+L2	goal	/ɡoʊl/	goal	n.	目标	Ten words is my daily goal.	十个单词是我的每日目标。
+L2	schedule	/ˈskedʒuːl/	sched-ule	n.	日程；安排	My schedule is full today.	我今天日程很满。
+L2	project	/ˈprɑːdʒekt/	proj-ect	n.	项目	This project is almost done.	这个项目快做完了。
+L2	report	/rɪˈpɔːrt/	re-port	n./v.	报告；汇报	Send the report by Friday.	周五前发报告。
+L2	note	/noʊt/	note	n.	笔记；便条	Take a quick note.	快速记个笔记。
+L2	list	/lɪst/	list	n.	清单；列表	Add eggs to the shopping list.	把鸡蛋加到购物清单。
+L2	file	/faɪl/	file	n.	文件	Save the file before closing.	关闭前先保存文件。
+L2	folder	/ˈfoʊldər/	fold-er	n.	文件夹	Put it in the work folder.	把它放进工作文件夹。
+L2	screen	/skriːn/	screen	n.	屏幕	Clean your phone screen.	擦擦你的手机屏幕。
+L2	password	/ˈpæswɜːrd/	pass-word	n.	密码	Keep your password safe.	保管好你的密码。
+L2	account	/əˈkaʊnt/	ac-count	n.	账号；账户	Log in to your account.	登录你的账号。
+L2	settings	/ˈsetɪŋz/	set-tings	n.	设置	Change it in settings.	在设置里修改它。
+L2	update	/ʌpˈdeɪt/	up-date	v./n.	更新	Please update the app.	请更新一下软件。
+L2	check	/tʃek/	check	v.	检查；核对	Let me check the address.	我核对一下地址。
+L2	save	/seɪv/	save	v.	保存；节省	Click here to save it.	点这里保存。
+L2	share	/ʃer/	share	v.	分享	Thanks for sharing this.	谢谢分享这个。
+L2	search	/sɜːrtʃ/	search	v./n.	搜索	Search for the nearest cafe.	搜索最近的咖啡馆。
+L2	deliver	/dɪˈlɪvər/	de-liv-er	v.	配送；送达	We deliver to your door.	我们送货上门。
+L2	receive	/rɪˈsiːv/	re-ceive	v.	收到	I did not receive it yet.	我还没收到。
+L2	reply	/rɪˈplaɪ/	re-ply	v./n.	回复	I will reply this afternoon.	我今天下午回复。
+L2	choose	/tʃuːz/	choose	v.	选择	Choose the one you like.	选你喜欢的那个。
+L2	decide	/dɪˈsaɪd/	de-cide	v.	决定	Let us decide tonight.	我们今晚决定吧。
+L2	agree	/əˈɡriː/	a-gree	v.	同意	I agree with you.	我同意你的看法。
+L2	confirm	/kənˈfɜːrm/	con-firm	v.	确认	Please confirm your booking.	请确认你的预订。
+L2	cancel	/ˈkænsəl/	can-cel	v.	取消	We had to cancel the trip.	我们只好取消行程。
+L2	delay	/dɪˈleɪ/	de-lay	v./n.	推迟；延误	The flight has a short delay.	航班稍微延误了一点。
+L2	prepare	/prɪˈper/	pre-pare	v.	准备	Prepare your bag tonight.	今晚把包准备好。
+L2	practice	/ˈpræktɪs/	prac-tice	v./n.	练习	Practice makes it natural.	多练就自然了。
+L2	repeat	/rɪˈpiːt/	re-peat	v.	重复	Could you repeat that?	你能再说一遍吗？
+L2	explain	/ɪkˈspleɪn/	ex-plain	v.	解释	Let me explain it simply.	我简单解释一下。
+L2	understand	/ˌʌndərˈstænd/	un-der-stand	v.	理解；听懂	Now I understand clearly.	现在我完全懂了。
+L2	believe	/bɪˈliːv/	be-lieve	v.	相信	I believe you can do it.	我相信你能做到。
+L2	hope	/hoʊp/	hope	v./n.	希望	I hope everything goes well.	希望一切顺利。
+L2	worry	/ˈwɜːri/	wor-ry	v.	担心	Do not worry too much.	别太担心。
+L2	relax	/rɪˈlæks/	re-lax	v.	放松	Take a breath and relax.	深呼吸放松一下。
+L2	enjoy	/ɪnˈdʒɔɪ/	en-joy	v.	享受	Enjoy your weekend!	周末愉快！
+L2	miss	/mɪs/	miss	v.	错过；想念	I missed the last bus.	我错过了末班车。
+L2	spend	/spend/	spend	v.	花费（时间/钱）	I spend ten minutes reading.	我花十分钟阅读。
+L2	cost	/kɔːst/	cost	v./n.	花费；费用	How much does it cost?	这个要多少钱？
+L2	borrow	/ˈbɑːroʊ/	bor-row	v.	借入	May I borrow your charger?	能借用一下你的充电器吗？
+L2	lend	/lend/	lend	v.	借出	I can lend you a pen.	我可以借你一支笔。
+L2	fix	/fɪks/	fix	v.	修理；解决	Can you fix this bug?	你能修好这个小问题吗？
+L2	build	/bɪld/	build	v.	建立；建造	Build one good habit first.	先养成一个好习惯。
+L2	follow	/ˈfɑːloʊ/	fol-low	v.	跟随；遵循	Follow the steps on screen.	按屏幕步骤操作。
+L2	join	/dʒɔɪn/	join	v.	加入	Want to join us for tea?	要一起喝茶吗？
+L2	meet	/miːt/	meet	v.	见面；遇见	Let us meet at noon.	我们中午见面吧。
+L2	visit	/ˈvɪzɪt/	vis-it	v.	拜访；参观	I will visit my parents.	我要去看望父母。
+L2	travel	/ˈtrævəl/	trav-el	v.	旅行	She loves to travel alone.	她喜欢独自旅行。
+L2	arrive	/əˈraɪv/	ar-rive	v.	到达	What time do you arrive?	你几点到？
+L2	return	/rɪˈtɜːrn/	re-turn	v.	返回；退还	I will return it tomorrow.	我明天还给你。
+L2	carry	/ˈkæri/	car-ry	v.	携带；搬运	This bag is easy to carry.	这个包很好拿。
+L2	throw	/θroʊ/	throw	v.	扔；丢掉	Throw the trash in the bin.	把垃圾扔进桶里。
+L2	pick	/pɪk/	pick	v.	挑选；捡起	Pick your favorite color.	挑你喜欢的颜色。
+L2	break	/breɪk/	break	v./n.	休息；打破	Let us take a quick break.	我们快速休息一下。
+L2	rest	/rest/	rest	v./n.	休息	Get some rest tonight.	今晚好好休息。
+L2	smile	/smaɪl/	smile	v./n.	微笑	A warm smile helps a lot.	温暖的微笑很有用。
+L2	laugh	/læf/	laugh	v.	大笑	That joke made me laugh.	那个笑话把我逗笑了。
+L2	hurt	/hɜːrt/	hurt	v.	疼；伤害	Does your back hurt?	你背疼吗？
+L2	mistake	/mɪˈsteɪk/	mis-take	n.	错误	Making mistakes is normal.	犯错很正常。
+L2	reason	/ˈriːzən/	rea-son	n.	原因；理由	What is the main reason?	主要原因是什么？
+L2	result	/rɪˈzʌlt/	re-sult	n.	结果	Wait for the final result.	等最终结果。
+L2	chance	/tʃæns/	chance	n.	机会	Give it another chance.	再给它一次机会。
+L2	habit	/ˈhæbɪt/	hab-it	n.	习惯	Good habits save energy.	好习惯省力气。
+L2	health	/helθ/	health	n.	健康	Sleep is key to health.	睡眠是健康的关键。
+L2	doctor	/ˈdɑːktər/	doc-tor	n.	医生	See a doctor if it gets worse.	严重了就去看医生。
+L2	medicine	/ˈmedɪsən/	med-i-cine	n.	药	Take this medicine after meals.	饭后吃这个药。
+L2	exercise	/ˈeksərsaɪz/	ex-er-cise	n./v.	锻炼	Light exercise clears the mind.	轻度运动让头脑清醒。
+L2	available	/əˈveɪləbəl/	a-vail-a-ble	adj.	有空的；可用的	Is this seat available?	这个座位有人吗？
+L2	useful	/ˈjuːsfəl/	use-ful	adj.	有用的	This tiny tool is useful.	这个小工具很有用。
+L2	careful	/ˈkerfəl/	care-ful	adj.	小心的；仔细的	Be careful with hot water.	小心热水。
+L2	patient	/ˈpeɪʃənt/	pa-tient	adj.	耐心的	Be patient with yourself.	对自己有耐心。
+L2	polite	/pəˈlaɪt/	po-lite	adj.	礼貌的	A polite note goes a long way.	礼貌的说法很有用。
+L2	friendly	/ˈfrendli/	friend-ly	adj.	友好的	Our neighbors are friendly.	我们的邻居很友好。
+L2	helpful	/ˈhelpfəl/	help-ful	adj.	有帮助的	Your tip was really helpful.	你的建议真有帮助。
+L2	comfortable	/ˈkʌmftərbəl/	com-fort-a-ble	adj.	舒服的	This sofa is comfortable.	这张沙发很舒服。
+L2	convenient	/kənˈviːniənt/	con-ven-ient	adj.	方便的	Online payment is convenient.	在线支付很方便。
+L2	clear	/klɪr/	clear	adj.	清晰的；清楚的	Is the instruction clear?	说明清楚吗？
+L2	common	/ˈkɑːmən/	com-mon	adj.	常见的；普通的	That is a common word.	那是个很常见的词。
+L2	special	/ˈspeʃəl/	spe-cial	adj.	特别的	Today is a special day.	今天是个特别的日子。
+L2	correct	/kəˈrekt/	cor-rect	adj.	正确的	Yes, that is correct.	对，这是正确的。
+L2	possible	/ˈpɑːsəbəl/	pos-si-ble	adj.	可能的	Keep it as simple as possible.	尽量保持简单。
+L2	necessary	/ˈnesəseri/	nec-es-sar-y	adj.	必要的	No extra step is necessary.	不需要多余步骤。
+L2	similar	/ˈsɪmələr/	sim-i-lar	adj.	相似的	These two words look similar.	这两个词长得很像。
+L2	popular	/ˈpɑːpjələr/	pop-u-lar	adj.	受欢迎的	That shop is very popular.	那家店很受欢迎。
+L2	expensive	/ɪkˈspensɪv/	ex-pen-sive	adj.	贵的	Good coffee is not expensive.	好咖啡并不贵。
+L2	cheap	/tʃiːp/	cheap	adj.	便宜的	This ticket is really cheap.	这张票真便宜。
+L2	heavy	/ˈhevi/	heav-y	adj.	重的	This box is too heavy.	这个箱子太重了。
+L2	light	/laɪt/	light	adj./n.	轻的；光	Turn on the desk light.	打开台灯。
+L2	bright	/braɪt/	bright	adj.	明亮的	The morning looks bright.	早晨看起来很明亮。
+L2	dark	/dɑːrk/	dark	adj.	暗的；深色的	It gets dark at six.	六点就天黑了。
+L2	dry	/draɪ/	dry	adj.	干的	Keep the box in a dry place.	把盒子放在干燥处。
+L2	wet	/wet/	wet	adj.	湿的	The floor is still wet.	地板还是湿的。
+L2	dirty	/ˈdɜːrti/	dir-ty	adj.	脏的	My hands are dirty.	我手脏了。
+L2	loud	/laʊd/	loud	adj.	吵的；大声的	The music is too loud.	音乐太吵了。
+L2	thirsty	/ˈθɜːrsti/	thirs-ty	adj.	口渴的	I am a little thirsty.	我有点渴了。
+L2	bored	/bɔːrd/	bored	adj.	无聊的	I feel bored right now.	我现在有点无聊。
+L2	nervous	/ˈnɜːrvəs/	ner-vous	adj.	紧张的	Do not be nervous.	别紧张。
+L2	proud	/praʊd/	proud	adj.	骄傲的；自豪	I am proud of you.	我为你骄傲。
+L2	sick	/sɪk/	sick	adj.	生病的	She stayed home sick.	她生病在家休息。
+L2	strong	/strɔːŋ/	strong	adj.	强壮的；强烈的	Strong coffee wakes me up.	浓咖啡能让我清醒。
+L2	fresh	/freʃ/	fresh	adj.	新鲜的	Fresh air feels amazing.	新鲜空气真舒服。
+L2	delicious	/dɪˈlɪʃəs/	de-li-cious	adj.	美味的	The noodles are delicious.	这面条真好吃。
+L2	sweet	/swiːt/	sweet	adj.	甜的	Not too sweet, please.	请不要太甜。
+L2	spicy	/ˈspaɪsi/	spi-cy	adj.	辣的	Do you like spicy food?	你喜欢吃辣吗？
+L2	salty	/ˈsɔːlti/	salt-y	adj.	咸的	The soup is slightly salty.	这汤稍微有点咸。
+L2	favorite	/ˈfeɪvərɪt/	fa-vor-ite	adj.	最喜欢的	Tea is my favorite drink.	茶是我最喜欢的饮料。
+L2	normal	/ˈnɔːrməl/	nor-mal	adj.	正常的	That is totally normal.	那完全正常。
+L2	extra	/ˈekstrə/	ex-tra	adj.	额外的	I need five extra minutes.	我再需要五分钟。
+L2	local	/ˈloʊkəl/	lo-cal	adj.	当地的	Try the local snacks here.	尝尝这里的当地小吃。
+L2	online	/ˌɑːnˈlaɪn/	on-line	adj./adv.	在线的	I ordered it online.	我在网上订的。
+L2	instead	/ɪnˈsted/	in-stead	adv.	代替；改为	Let us walk instead.	我们改为走路吧。
+L2	especially	/ɪˈspeʃəli/	es-pe-cial-ly	adv.	尤其；特别	I like fruit, especially peaches.	我爱水果，尤其是桃子。
+L2	finally	/ˈfaɪnəli/	fi-nal-ly	adv.	终于；最后	Friday is finally here!	终于到周五了！
+L2	suddenly	/ˈsʌdənli/	sud-den-ly	adv.	突然	It suddenly started raining.	突然开始下雨了。
+L2	quietly	/ˈkwaɪətli/	qui-et-ly	adv.	安静地	Learn quietly every day.	每天安安静静学一点。
+L2	carefully	/ˈkerfəli/	care-ful-ly	adv.	仔细地	Read the line carefully.	仔细读这一行。
+L2	quickly	/ˈkwɪkli/	quick-ly	adv.	快速地	It loads very quickly.	它加载得很快。
+L2	slowly	/ˈsloʊli/	slow-ly	adv.	慢慢地	Say it slowly once more.	再慢慢说一遍。
+L2	exactly	/ɪɡˈzæktli/	ex-act-ly	adv.	正好；确切地	That is exactly right.	完全正确。
+L2	nearly	/ˈnɪrli/	near-ly	adv.	将近；差不多	It is nearly noon now.	差不多中午了。
+L2	everywhere	/ˈevriwer/	ev-ery-where	adv.	到处	I looked everywhere for it.	我到处都找过了。
+L2	outside	/ˌaʊtˈsaɪd/	out-side	adv./prep.	在外面	Wait outside the gate.	在大门外面等。
+L2	inside	/ˌɪnˈsaɪd/	in-side	adv./prep.	在里面	Come inside, it is cold.	进来吧，外面冷。
+L2	neighbor	/ˈneɪbər/	neigh-bor	n.	邻居	My neighbor gave us apples.	邻居送了我们苹果。
+L2	focus	/ˈfoʊkəs/	fo-cus	v./n.	专注；重点	Focus on one word now.	现在专注一个单词。
+L2	memory	/ˈmeməri/	mem-o-ry	n.	记忆	Seeing words often helps memory.	常见面有助记忆。
+L2	season	/ˈsiːzən/	sea-son	n.	季节	Autumn is my favorite season.	秋天是我最喜欢的季节。
+L3	of course	/əv kɔːrs/	of course	phr.	当然	Of course you can try.	你当然可以试试。
+L3	no problem	/noʊ ˈprɑːbləm/	no prob-lem	phr.	没问题	No problem, I got it.	没问题，交给我。
+L3	thank you	/θæŋk juː/	thank you	phr.	谢谢你	Thank you for waiting.	谢谢你等待。
+L3	excuse me	/ɪkˈskjuːz miː/	ex-cuse me	phr.	打扰一下	Excuse me, where is the exit?	打扰一下，出口在哪？
+L3	on time	/ɑːn taɪm/	on time	phr.	准时	The train arrived on time.	火车准时到达。
+L3	in time	/ɪn taɪm/	in time	phr.	及时	We got there just in time.	我们刚好及时赶到。
+L3	right now	/raɪt naʊ/	right now	phr.	立刻；此时此刻	I am busy right now.	我现在正忙着。
+L3	right away	/raɪt əˈweɪ/	right a-way	phr.	马上	I will do it right away.	我马上就办。
+L3	in fact	/ɪn fækt/	in fact	phr.	事实上；其实	In fact, it is pretty easy.	其实它相当简单。
+L3	by the way	/baɪ ðə weɪ/	by the way	phr.	顺便问一下	By the way, how are you?	顺便问一下，你最近好吗？
+L3	for example	/fɔːr ɪɡˈzæmpəl/	for ex-am-ple	phr.	例如	Try fruit, for example apples.	试试水果，比如苹果。
+L3	a little bit	/ə ˈlɪtəl bɪt/	a lit-tle bit	phr.	一点点	I am a little bit tired.	我有一点点累。
+L3	a lot of	/ə lɑːt əv/	a lot of	phr.	很多	There is a lot of water.	有很多水。
+L3	too much	/tuː mʌtʃ/	too much	phr.	太多	Do not drink too much coffee.	别喝太多咖啡。
+L3	kind of	/kaɪnd əv/	kind of	phr.	有点儿	It is kind of cold today.	今天有点儿冷。
+L3	at least	/æt liːst/	at least	phr.	至少	Learn at least five words daily.	每天至少学五个词。
+L3	at first	/æt fɜːrst/	at first	phr.	起初	It felt hard at first.	起初觉得挺难。
+L3	in the end	/ɪn ði end/	in the end	phr.	最后；结果	It worked out in the end.	最后顺利解决了。
+L3	as soon as	/æz suːn æz/	as soon as	phr.	一……就……	Call me as soon as you arrive.	你一到就给我打电话。
+L3	as well	/æz wel/	as well	phr.	也	I like tea as well.	我也喜欢茶。
+L3	turn on	/tɜːrn ɑːn/	turn on	phr.	打开（电器/灯）	Please turn on the light.	请把灯打开。
+L3	turn off	/tɜːrn ɔːf/	turn off	phr.	关掉（电器/灯）	Turn off the screen at night.	晚上关掉屏幕。
+L3	wake up	/weɪk ʌp/	wake up	phr.	醒来；起床	I wake up at seven.	我七点醒来。
+L3	get up	/ɡet ʌp/	get up	phr.	起床；起身	Time to get up now.	该起床了。
+L3	sit down	/sɪt daʊn/	sit down	phr.	坐下	Please sit down and rest.	请坐下休息。
+L3	stand up	/stænd ʌp/	stand up	phr.	站起来	Stand up every hour.	每小时站起来一次。
+L3	go out	/ɡoʊ aʊt/	go out	phr.	出门；外出	Let us go out for lunch.	我们出去吃午饭吧。
+L3	come back	/kʌm bæk/	come back	phr.	回来	Come back before dark.	天黑前回来。
+L3	look for	/lʊk fɔːr/	look for	phr.	寻找	I am looking for my keys.	我在找我的钥匙。
+L3	look at	/lʊk æt/	look at	phr.	看；注视	Look at this new chart.	看这个新图表。
+L3	look up	/lʊk ʌp/	look up	phr.	查阅；抬头看	Look up a word if needed.	需要时查一下单词。
+L3	find out	/faɪnd aʊt/	find out	phr.	查明；发现	Let us find out the reason.	我们查查原因。
+L3	figure out	/ˈfɪɡjər aʊt/	fig-ure out	phr.	弄明白；想出	I will figure it out.	我会弄明白的。
+L3	make sure	/meɪk ʃʊr/	make sure	phr.	确保；确认	Make sure the door is locked.	确保门锁好了。
+L3	take care	/teɪk ker/	take care	phr.	保重；小心	Take care on your way home.	回家路上小心。
+L3	take a break	/teɪk ə breɪk/	take a break	phr.	休息一下	Take a break after an hour.	过一小时休息一下。
+L3	take your time	/teɪk jʊr taɪm/	take your time	phr.	慢慢来	Take your time, no rush.	慢慢来，不着急。
+L3	give up	/ɡɪv ʌp/	give up	phr.	放弃	Do not give up so easily.	别这么轻易放弃。
+L3	keep going	/kiːp ˈɡoʊɪŋ/	keep go-ing	phr.	继续前进	Just keep going a little more.	再坚持一下。
+L3	hold on	/hoʊld ɑːn/	hold on	phr.	稍等；坚持住	Hold on, let me check.	稍等，我看看。
+L3	hang on	/hæŋ ɑːn/	hang on	phr.	等一下	Hang on for five seconds.	等我五秒钟。
+L3	wait for	/weɪt fɔːr/	wait for	phr.	等待	I am waiting for the bus.	我在等公交车。
+L3	pick up	/pɪk ʌp/	pick up	phr.	捡起；接人；拿	I will pick up some milk.	我顺路买点牛奶。
+L3	put down	/pʊt daʊn/	put down	phr.	放下；记下	Put down your phone for now.	先放下手机吧。
+L3	write down	/raɪt daʊn/	write down	phr.	写下来	Write down this phone number.	记下这个电话号码。
+L3	put on	/pʊt ɑːn/	put on	phr.	穿上；戴上	Put on your coat outside.	出门穿上外套。
+L3	take off	/teɪk ɔːf/	take off	phr.	脱掉；起飞	Take off your wet shoes.	脱掉湿鞋子。
+L3	throw away	/θroʊ əˈweɪ/	throw a-way	phr.	扔掉	Do not throw away the box.	别把盒子扔掉。
+L3	clean up	/kliːn ʌp/	clean up	phr.	打扫干净	Let us clean up the desk.	我们把桌子收拾干净。
+L3	set up	/set ʌp/	set up	phr.	设置；建立	Set up the timer for ten minutes.	把计时器设为十分钟。
+L3	log in	/lɔːɡ ɪn/	log in	phr.	登录	Log in with your email.	用你的邮箱登录。
+L3	sign up	/saɪn ʌp/	sign up	phr.	注册；报名	Sign up for free today.	今天免费注册。
+L3	try on	/traɪ ɑːn/	try on	phr.	试穿	Can I try on this jacket?	我可以试穿这件外套吗？
+L3	run out of	/rʌn aʊt əv/	run out of	phr.	用光	We ran out of coffee.	我们咖啡喝完了。
+L3	get ready	/ɡet ˈredi/	get read-y	phr.	做好准备	Get ready for the meeting.	准备开会吧。
+L3	get back	/ɡet bæk/	get back	phr.	回来；回复	I will get back to you soon.	我很快回复你。
+L3	go ahead	/ɡoʊ əˈhed/	go a-head	phr.	请便；继续	Go ahead and start first.	你先开始吧。
+L3	sounds good	/saʊndz ɡʊd/	sounds good	phr.	听起来不错	Sounds good, see you then.	听起来不错，到时候见。
+L3	no worries	/noʊ ˈwɜːriz/	no wor-ries	phr.	没关系；别担心	No worries, take your time.	没关系，慢慢来。
+L3	my bad	/maɪ bæd/	my bad	phr.	我的错	My bad, I clicked wrong.	我的错，我点错了。
+L3	never mind	/ˈnevər maɪnd/	nev-er mind	phr.	没关系；算了	Never mind, I found it.	没事了，我找到了。
+L3	make sense	/meɪk sens/	make sense	phr.	有道理；讲得通	Oh, that makes sense now.	哦，这下说得通了。
+L3	so far	/soʊ fɑːr/	so far	phr.	到目前为止	So far, everything looks good.	目前一切顺利。
+L3	up to you	/ʌp tuː juː/	up to you	phr.	随你决定	Lunch place is up to you.	午饭去哪随你定。
+L3	just in case	/dʒʌst ɪn keɪs/	just in case	phr.	以防万一	Bring a jacket just in case.	带件外套以防万一。
+L3	all right	/ɔːl raɪt/	all right	phr.	好的；没事	All right, let us begin.	好的，我们开始吧。
+L3	have fun	/hæv fʌn/	have fun	phr.	玩得开心	Have fun on your trip!	旅途愉快！
+L3	good luck	/ɡʊd lʌk/	good luck	phr.	祝你好运	Good luck with your new job.	祝你新工作顺利。
+L3	see you later	/siː juː ˈleɪtər/	see you la-ter	phr.	待会见	See you later at five.	五点待会见。
+L3	nice job	/naɪs dʒɑːb/	nice job	phr.	干得不错	Nice job finishing today!	今天完成得不错！
